@@ -6,9 +6,9 @@
 
 ---
 
-- 🔭 I’m currently working on **ChefMate**, a mobile app for sharing recipes  
+ 
 - 🌱 I’m actively learning **Node.js, REST APIs, Docker, Redis
-- 👩‍💻 I develop projects using **Kotlin**, **Java**, **Node.js**
+- 👩‍💻 I develop projects using **Kotlin**, **Java**, **Node.js**,**React-Native**
 - 📝 I enjoy documenting my projects while exploring backend technologies  
 
 ---
