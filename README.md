@@ -1,24 +1,24 @@
 # Hi 👋, I'm Zeynep Akbaş
 
-### Computer Engineering Graduate | AI & Full-Stack Developer
+### Computer Engineering Graduate | AI & Software Developer
 
-I'm a Computer Engineering graduate focused on building **AI-powered applications, backend systems, and modern software products**.
+I'm a Computer Engineering graduate passionate about building **AI-powered applications, intelligent systems, and modern software solutions**.
 
-I enjoy turning ideas into practical and scalable solutions, with a particular interest in **Artificial Intelligence, Machine Learning, NLP, backend development, and software architecture**.
+My interests include Artificial Intelligence, Machine Learning, Natural Language Processing, backend development, and full-stack software engineering. I enjoy transforming ideas into practical applications by combining AI technologies with software development.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Computer Engineering Graduate
-* 🤖 Passionate about **Artificial Intelligence, Machine Learning, and NLP**
-* 💻 Building **AI-powered desktop, backend, and full-stack applications**
-* 🌐 Developing backend services and REST APIs
-* 📱 Developing Android applications with **Kotlin & Jetpack Compose**
-* ⚛️ Building cross-platform applications with **React Native & TypeScript**
-* 🗄️ Working with **PostgreSQL, Supabase, Prisma, and modern database architectures**
-* 🎨 Interested in **UI/UX, software architecture, performance optimization, and clean code**
-* 🔍 Continuously learning and improving through real-world projects
+- 🎓 Computer Engineering Graduate
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and NLP
+- 💻 Building AI-powered applications and intelligent software systems
+- ⚙️ Developing backend services and RESTful APIs
+- 📱 Android development with Kotlin and Jetpack Compose
+- ⚛️ Cross-platform development with React Native and TypeScript
+- 🗄️ Working with PostgreSQL, Supabase, Prisma, and database architectures
+- 🧠 Exploring semantic search, vector databases, and AI integration
+- 🔍 Passionate about software architecture, automation, and problem-solving
 
 ---
 
@@ -26,57 +26,55 @@ I enjoy turning ideas into practical and scalable solutions, with a particular i
 
 ### 🤖 AI & Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)
 
-* Natural Language Processing
-* Semantic Search
-* Text Embeddings
-* Document Analysis
-* AI-powered Content Generation
-* Machine Learning
+
+\
+
+
+- Natural Language Processing (NLP)
+- Semantic Search & Text Embeddings
+- Document Analysis & Retrieval
+- AI-powered Content Generation
+- Machine Learning Fundamentals
+- AI Integration & Automation
 
 ### ⚙️ Backend & APIs
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
 
-* REST API Development
-* Backend Architecture
-* Authentication & Authorization
-* Database Design
-* Real-time Communication
+
+
+
+\
+
+
+- RESTful API Development
+- Backend Architecture
+- Authentication & Authorization
+- Database Design
+- Real-time Communication
 
 ### 📱 Mobile Development
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge\&logo=jetpackcompose\&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
 
+
+
+\
 
 
 ### 🔧 Tools & Development
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
+
+
+\
+
 
 ---
 
-
+## 💻 Featured Projects
 
 ### 📰 NewsPilot AI
 
-An AI-powered desktop application for collecting, filtering, clustering, and analyzing news from multiple sources.
+An AI-powered desktop news application that collects, filters, clusters, and analyzes news from multiple sources to generate automated video news content.
 
 **Technologies:**
 
@@ -84,19 +82,35 @@ An AI-powered desktop application for collecting, filtering, clustering, and ana
 
 **Key Features:**
 
-* 🧠 Semantic news clustering and duplicate detection
-* 🔎 Intelligent news filtering and ranking
-* 🤖 AI-powered news analysis and summarization
-* ✍️ Automated news script generation
-* 🎙️ Text-to-speech integration
-* 🎬 AI-powered video news generation
-* 🖥️ Desktop-based video news presentation
+- 🧠 Semantic news clustering and duplicate detection
+- 🔎 Intelligent news filtering and ranking
+- 🤖 AI-powered news analysis and summarization
+- ✍️ Automated news script generation
+- 🎙️ Text-to-speech integration
+- 🎬 Automated video news production
+- 🖥️ Desktop-based video news presentation
 
----
+### 🏷️ Smart Expiration Tracking & AI Campaign System (SKT)
+
+An AI-powered inventory and campaign management system developed as a graduation project. The application focuses on tracking product expiration dates, identifying critical inventory, and transforming inventory data into actionable marketing opportunities.
+
+**Technologies:**
+
+`Python` `AI Integration` `REST APIs` `Database Design` `Automation`
+
+**Key Features:**
+
+- 📦 Product inventory and expiration date tracking
+- ⏳ Identification of products approaching expiration dates
+- 🚨 Automated detection of critical inventory
+- 🤖 AI-generated campaign and promotion suggestions
+- 🎨 Product-specific promotional poster generation
+- 📊 Data-driven campaign planning and automation
+- ♻️ Supporting inventory optimization and food waste reduction
 
 ### 📄 DocMind
 
-An AI-powered PDF analysis application designed to make large documents easier to search and understand.
+An AI-powered PDF analysis application designed to make large documents easier to search, explore, and understand.
 
 **Technologies:**
 
@@ -104,27 +118,15 @@ An AI-powered PDF analysis application designed to make large documents easier t
 
 **Key Features:**
 
-* 📑 PDF text extraction
-* ✂️ Intelligent text chunking
-* 🔎 Semantic document search
-* 🧠 Vector-based retrieval
-* 🤖 AI-assisted document analysis
+- 📑 PDF text extraction
+- ✂️ Intelligent text chunking
+- 🔎 Semantic document search
+- 🧠 Vector-based information retrieval
+- 🤖 AI-assisted document analysis
 
----
+### 📱 WorkScan
 
-### 📱 ChefMate
-
-A mobile recipe application built for Android with a modern and intuitive user experience.
-
-**Technologies:**
-
-`Kotlin` `Jetpack Compose` `Android`
-
----
-
-### 💼 WorkScan
-
-A full-stack application combining mobile development with a real-time backend architecture.
+A full-stack application combining cross-platform mobile development with a real-time backend architecture.
 
 **Technologies:**
 
@@ -132,34 +134,35 @@ A full-stack application combining mobile development with a real-time backend a
 
 **Key Features:**
 
-* 🔐 JWT-based authentication
-* ⚡ Real-time communication
-* 🌐 REST API architecture
-* 🗄️ Database integration
-* 📱 Cross-platform mobile application
+- 🔐 JWT-based authentication
+- ⚡ Real-time communication
+- 🌐 RESTful API architecture
+- 🗄️ Database integration
+- 📱 Cross-platform mobile application
+
+### 🍳 ChefMate
+
+A mobile recipe application developed for Android, featuring a modern and intuitive user interface.
+
+**Technologies:**
+
+`Kotlin` `Jetpack Compose` `Android`
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zeynepakbs&show_icons=true&theme=transparent&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs&layout=compact&theme=transparent&hide_border=true" height="170"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=zeynepakbs&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=zeynepakbs\&show_icons=true\&theme=transparent\&hide_border=true)" height="170"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs\&layout=compact\&theme=transparent\&hide_border=true)" height="170"/>
+\</p>
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="left">
-  <a href="mailto:zzynpakbas@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/zeynepakbs">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<p align="left">   \<a href="mailto\:zzynpakbas\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/zeynepakbs](https://github.com/zeynepakbs)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
-### 💡 Building intelligent software, one project at a time.
+### 💡 Building intelligent solutions through AI and software engineering.
