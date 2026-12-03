@@ -151,18 +151,29 @@ A mobile recipe application developed for Android, featuring a modern and intuit
 ---
 
 ## 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=zeynepakbs&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=zeynepakbs\&show_icons=true\&theme=transparent\&hide_border=true)" height="170"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs\&layout=compact\&theme=transparent\&hide_border=true)" height="170"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zeynepakbs&show_icons=true&theme=transparent&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeynepakbs&layout=compact&theme=transparent&hide_border=true" height="170" alt="Top Languages" />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="mailto\:zzynpakbas\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/zeynepakbs](https://github.com/zeynepakbs)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="left">
+  <a href="mailto:zzynpakbas@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/zeynepakbs">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
+---
+
+### 💡 Building intelligent solutions through AI and software engineering.
 ---
 
 ### 💡 Building intelligent solutions through AI and software engineering.
